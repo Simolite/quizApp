@@ -1,0 +1,30 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+    "ANTHROPIC_AUTH_TOKEN": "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",
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_MODEL": "openrouter/free"
+  },
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Bash(git checkout *)",
+      "Bash(git add *)",
+      "Bash(php *)",
+      "Bash(curl -s http://localhost:8000/school_app/login/login.php)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(npx tailwindcss-cli@latest *)",
+      "Bash(npm -v)",
+      "Bash(npx --version)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "PowerShell(Get-NetTCPConnection *)",
+      "Bash(npx vite *)",
+      "Bash(rm -rf backend/.git frontend/.git .git/modules)",
+      "Bash(git rm *)",
+      "Bash(git reset *)"
+    ]
+  }
+}
